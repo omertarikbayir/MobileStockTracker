@@ -1,0 +1,354 @@
+Folder PATH listing for volume BOSALAN
+Volume serial number is 38E1-67E7
+D:.
+³   .flutter-plugins-dependencies
+³   .gitignore
+³   .metadata
+³   analysis_options.yaml
+³   filesTree.txt
+³   LICENSE
+³   mobile_stock_tracker.iml
+³   pubspec.lock
+³   pubspec.yaml
+³   README.md
+³   
+ÃÄÄÄ.dart_tool
+³   ³   package_config.json
+³   ³   package_graph.json
+³   ³   version
+³   ³   
+³   ÃÄÄÄdartpad
+³   ³       web_plugin_registrant.dart
+³   ³       
+³   ÀÄÄÄflutter_build
+³           dart_plugin_registrant.dart
+³           
+ÃÄÄÄ.github
+³   ³   pull_request_template.md
+³   ³   
+³   ÃÄÄÄISSUE_TEMPLATE
+³   ³       bug_report.md
+³   ³       
+³   ÀÄÄÄworkflows
+³           flutter-ci.yml
+³           
+ÃÄÄÄ.idea
+³   ³   modules.xml
+³   ³   workspace.xml
+³   ³   
+³   ÃÄÄÄlibraries
+³   ³       Dart_SDK.xml
+³   ³       KotlinJavaRuntime.xml
+³   ³       
+³   ÀÄÄÄrunConfigurations
+³           main_dart.xml
+³           
+ÃÄÄÄandroid
+³   ³   .gitignore
+³   ³   build.gradle.kts
+³   ³   gradle.properties
+³   ³   gradlew
+³   ³   gradlew.bat
+³   ³   local.properties
+³   ³   mobile_stock_tracker_android.iml
+³   ³   settings.gradle.kts
+³   ³   
+³   ÃÄÄÄapp
+³   ³   ³   build.gradle.kts
+³   ³   ³   
+³   ³   ÀÄÄÄsrc
+³   ³       ÃÄÄÄdebug
+³   ³       ³       AndroidManifest.xml
+³   ³       ³       
+³   ³       ÃÄÄÄmain
+³   ³       ³   ³   AndroidManifest.xml
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄjava
+³   ³       ³   ³   ÀÄÄÄio
+³   ³       ³   ³       ÀÄÄÄflutter
+³   ³       ³   ³           ÀÄÄÄplugins
+³   ³       ³   ³                   GeneratedPluginRegistrant.java
+³   ³       ³   ³                   
+³   ³       ³   ÃÄÄÄkotlin
+³   ³       ³   ³   ÀÄÄÄcom
+³   ³       ³   ³       ÀÄÄÄexample
+³   ³       ³   ³           ÀÄÄÄmobile_stock_tracker
+³   ³       ³   ³                   MainActivity.kt
+³   ³       ³   ³                   
+³   ³       ³   ÀÄÄÄres
+³   ³       ³       ÃÄÄÄdrawable
+³   ³       ³       ³       launch_background.xml
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄdrawable-v21
+³   ³       ³       ³       launch_background.xml
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-hdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-mdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-xhdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-xxhdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-xxxhdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄvalues
+³   ³       ³       ³       styles.xml
+³   ³       ³       ³       
+³   ³       ³       ÀÄÄÄvalues-night
+³   ³       ³               styles.xml
+³   ³       ³               
+³   ³       ÀÄÄÄprofile
+³   ³               AndroidManifest.xml
+³   ³               
+³   ÀÄÄÄgradle
+³       ÀÄÄÄwrapper
+³               gradle-wrapper.jar
+³               gradle-wrapper.properties
+³               
+ÃÄÄÄassets
+³       icon.png
+³       
+ÃÄÄÄbuild
+³   ÃÄÄÄnative_assets
+³   ³   ÃÄÄÄflutter-tester
+³   ³   ÀÄÄÄwindows
+³   ³           native_assets.json
+³   ³           
+³   ÃÄÄÄtest_cache
+³   ³   ÀÄÄÄbuild
+³   ³           b70f9274ac3b5ec9754be8774a3c9a1c.cache.dill.track.dill
+³   ³           
+³   ÀÄÄÄunit_test_assets
+³       ³   AssetManifest.bin
+³       ³   FontManifest.json
+³       ³   NativeAssetsManifest.json
+³       ³   NOTICES.Z
+³       ³   
+³       ÃÄÄÄfonts
+³       ³       MaterialIcons-Regular.otf
+³       ³       
+³       ÃÄÄÄpackages
+³       ³   ÀÄÄÄcupertino_icons
+³       ³       ÀÄÄÄassets
+³       ³               CupertinoIcons.ttf
+³       ³               
+³       ÀÄÄÄshaders
+³               ink_sparkle.frag
+³               stretch_effect.frag
+³               
+ÃÄÄÄios
+³   ³   .gitignore
+³   ³   
+³   ÃÄÄÄFlutter
+³   ³   ³   AppFrameworkInfo.plist
+³   ³   ³   Debug.xcconfig
+³   ³   ³   flutter_export_environment.sh
+³   ³   ³   Generated.xcconfig
+³   ³   ³   Release.xcconfig
+³   ³   ³   
+³   ³   ÀÄÄÄephemeral
+³   ³           flutter_lldbinit
+³   ³           flutter_lldb_helper.py
+³   ³           
+³   ÃÄÄÄRunner
+³   ³   ³   AppDelegate.swift
+³   ³   ³   GeneratedPluginRegistrant.h
+³   ³   ³   GeneratedPluginRegistrant.m
+³   ³   ³   Info.plist
+³   ³   ³   Runner-Bridging-Header.h
+³   ³   ³   SceneDelegate.swift
+³   ³   ³   
+³   ³   ÃÄÄÄAssets.xcassets
+³   ³   ³   ÃÄÄÄAppIcon.appiconset
+³   ³   ³   ³       Contents.json
+³   ³   ³   ³       Icon-App-1024x1024@1x.png
+³   ³   ³   ³       Icon-App-20x20@1x.png
+³   ³   ³   ³       Icon-App-20x20@2x.png
+³   ³   ³   ³       Icon-App-20x20@3x.png
+³   ³   ³   ³       Icon-App-29x29@1x.png
+³   ³   ³   ³       Icon-App-29x29@2x.png
+³   ³   ³   ³       Icon-App-29x29@3x.png
+³   ³   ³   ³       Icon-App-40x40@1x.png
+³   ³   ³   ³       Icon-App-40x40@2x.png
+³   ³   ³   ³       Icon-App-40x40@3x.png
+³   ³   ³   ³       Icon-App-60x60@2x.png
+³   ³   ³   ³       Icon-App-60x60@3x.png
+³   ³   ³   ³       Icon-App-76x76@1x.png
+³   ³   ³   ³       Icon-App-76x76@2x.png
+³   ³   ³   ³       Icon-App-83.5x83.5@2x.png
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄLaunchImage.imageset
+³   ³   ³           Contents.json
+³   ³   ³           LaunchImage.png
+³   ³   ³           LaunchImage@2x.png
+³   ³   ³           LaunchImage@3x.png
+³   ³   ³           README.md
+³   ³   ³           
+³   ³   ÀÄÄÄBase.lproj
+³   ³           LaunchScreen.storyboard
+³   ³           Main.storyboard
+³   ³           
+³   ÃÄÄÄRunner.xcodeproj
+³   ³   ³   project.pbxproj
+³   ³   ³   
+³   ³   ÃÄÄÄproject.xcworkspace
+³   ³   ³   ³   contents.xcworkspacedata
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄxcshareddata
+³   ³   ³           IDEWorkspaceChecks.plist
+³   ³   ³           WorkspaceSettings.xcsettings
+³   ³   ³           
+³   ³   ÀÄÄÄxcshareddata
+³   ³       ÀÄÄÄxcschemes
+³   ³               Runner.xcscheme
+³   ³               
+³   ÃÄÄÄRunner.xcworkspace
+³   ³   ³   contents.xcworkspacedata
+³   ³   ³   
+³   ³   ÀÄÄÄxcshareddata
+³   ³           IDEWorkspaceChecks.plist
+³   ³           WorkspaceSettings.xcsettings
+³   ³           
+³   ÀÄÄÄRunnerTests
+³           RunnerTests.swift
+³           
+ÃÄÄÄlib
+³   ³   main.dart
+³   ³   
+³   ÃÄÄÄmodels
+³   ³       product.dart
+³   ³       
+³   ÃÄÄÄscreens
+³   ³       barcode_scanner_screen.dart
+³   ³       product_list_screen.dart
+³   ³       
+³   ÀÄÄÄservices
+³           api_service.dart
+³           database_service.dart
+³           notification_service.dart
+³           pdf_service.dart
+³           
+ÃÄÄÄlinux
+³   ³   .gitignore
+³   ³   CMakeLists.txt
+³   ³   
+³   ÃÄÄÄflutter
+³   ³       CMakeLists.txt
+³   ³       generated_plugins.cmake
+³   ³       generated_plugin_registrant.cc
+³   ³       generated_plugin_registrant.h
+³   ³       
+³   ÀÄÄÄrunner
+³           CMakeLists.txt
+³           main.cc
+³           my_application.cc
+³           my_application.h
+³           
+ÃÄÄÄmacos
+³   ³   .gitignore
+³   ³   
+³   ÃÄÄÄFlutter
+³   ³   ³   Flutter-Debug.xcconfig
+³   ³   ³   Flutter-Release.xcconfig
+³   ³   ³   GeneratedPluginRegistrant.swift
+³   ³   ³   
+³   ³   ÀÄÄÄephemeral
+³   ³           Flutter-Generated.xcconfig
+³   ³           flutter_export_environment.sh
+³   ³           
+³   ÃÄÄÄRunner
+³   ³   ³   AppDelegate.swift
+³   ³   ³   DebugProfile.entitlements
+³   ³   ³   Info.plist
+³   ³   ³   MainFlutterWindow.swift
+³   ³   ³   Release.entitlements
+³   ³   ³   
+³   ³   ÃÄÄÄAssets.xcassets
+³   ³   ³   ÀÄÄÄAppIcon.appiconset
+³   ³   ³           app_icon_1024.png
+³   ³   ³           app_icon_128.png
+³   ³   ³           app_icon_16.png
+³   ³   ³           app_icon_256.png
+³   ³   ³           app_icon_32.png
+³   ³   ³           app_icon_512.png
+³   ³   ³           app_icon_64.png
+³   ³   ³           Contents.json
+³   ³   ³           
+³   ³   ÃÄÄÄBase.lproj
+³   ³   ³       MainMenu.xib
+³   ³   ³       
+³   ³   ÀÄÄÄConfigs
+³   ³           AppInfo.xcconfig
+³   ³           Debug.xcconfig
+³   ³           Release.xcconfig
+³   ³           Warnings.xcconfig
+³   ³           
+³   ÃÄÄÄRunner.xcodeproj
+³   ³   ³   project.pbxproj
+³   ³   ³   
+³   ³   ÃÄÄÄproject.xcworkspace
+³   ³   ³   ÀÄÄÄxcshareddata
+³   ³   ³           IDEWorkspaceChecks.plist
+³   ³   ³           
+³   ³   ÀÄÄÄxcshareddata
+³   ³       ÀÄÄÄxcschemes
+³   ³               Runner.xcscheme
+³   ³               
+³   ÃÄÄÄRunner.xcworkspace
+³   ³   ³   contents.xcworkspacedata
+³   ³   ³   
+³   ³   ÀÄÄÄxcshareddata
+³   ³           IDEWorkspaceChecks.plist
+³   ³           
+³   ÀÄÄÄRunnerTests
+³           RunnerTests.swift
+³           
+ÃÄÄÄtest
+³       product_test.dart
+³       widget_test.dart
+³       
+ÃÄÄÄweb
+³   ³   favicon.png
+³   ³   index.html
+³   ³   manifest.json
+³   ³   
+³   ÀÄÄÄicons
+³           Icon-192.png
+³           Icon-512.png
+³           Icon-maskable-192.png
+³           Icon-maskable-512.png
+³           
+ÀÄÄÄwindows
+    ³   .gitignore
+    ³   CMakeLists.txt
+    ³   
+    ÃÄÄÄflutter
+    ³   ³   CMakeLists.txt
+    ³   ³   generated_plugins.cmake
+    ³   ³   generated_plugin_registrant.cc
+    ³   ³   generated_plugin_registrant.h
+    ³   ³   
+    ³   ÀÄÄÄephemeral
+    ³       ÀÄÄÄ.plugin_symlinks
+    ÀÄÄÄrunner
+        ³   CMakeLists.txt
+        ³   flutter_window.cpp
+        ³   flutter_window.h
+        ³   main.cpp
+        ³   resource.h
+        ³   runner.exe.manifest
+        ³   Runner.rc
+        ³   utils.cpp
+        ³   utils.h
+        ³   win32_window.cpp
+        ³   win32_window.h
+        ³   
+        ÀÄÄÄresources
+                app_icon.ico
+                
